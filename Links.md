@@ -1,0 +1,5 @@
+[quartz-scheduler.org](http://www.quartz-scheduler.org/overview/quick-start.html)
+[samchu.logdown.com](http://samchu.logdown.com/posts/297038-use-quartz-in-spring-boot)
+[www.java2blog.com](http://www.java2blog.com/2016/01/spring-quartz-scheduler-example.html)
+[stackoverflow.com](http://stackoverflow.com/questions/28134883/spring-boot-using-a-service-in-quartz-job-execution)
+[concretepage.com](http://www.concretepage.com/spring-4/spring-4-quartz-2-scheduler-integration-annotation-example-using-javaconfig)
